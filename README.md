@@ -24,6 +24,15 @@ Implementation of a Convolutional Neural Network first **from scratch using NumP
 
 [View repository](https://github.com/MatheusBorgesBS/CNN-FOR-MNIST-DATASET)
 
+### Portfolio Optimization — Markowitz Model
+
+Application of **Modern Portfolio Theory** to the Brazilian
+stock market, including constrained portfolio optimization,
+efficient frontier construction, risk-return analysis, and
+historical backtesting against market benchmarks.
+
+[View repository](https://github.com/MatheusBorgesBS/MI109-fundamental-markowitz-optimizer)
+
 ### Image Deblurring via Optimization
 
 Image restoration formulated as a quadratic optimization problem, comparing methods such as **Gradient Descent, Conjugate Gradient, and L-BFGS-B**.
