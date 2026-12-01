@@ -31,7 +31,7 @@ stock market, including constrained portfolio optimization,
 efficient frontier construction, risk-return analysis, and
 historical backtesting against market benchmarks.
 
-[View repository](https://github.com/MatheusBorgesBS/MI109-fundamental-markowitz-optimizer)
+[View repository](https://github.com/MatheusBorgesBS/CMI109-fundamental-markowitz-optimizer)
 
 ### Image Deblurring via Optimization
 
